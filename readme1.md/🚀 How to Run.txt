@@ -1,0 +1,41 @@
+🚀 How to Run
+1. Clone or Extract Project
+git clone <your-repo-link>   # agar GitHub pe dala ho
+# ya agar ZIP hai toh extract karo
+
+2. Run Backend
+cd backend
+python -m venv venv
+venv\Scripts\activate    # Windows ke liye
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+
+
+Backend chalega on 👉 http://127.0.0.1:8000
+
+3. Run Frontend
+cd frontend
+npm install
+npm start
+
+
+Frontend chalega on 👉 http://localhost:3000
+
+✨ Features
+
+AI chatbot for health guidance 🤖
+
+Uses OpenAI GPT model for responses
+
+FastAPI backend + React frontend
+
+Clean & interactive UI
+
+⚠️ Disclaimer
+
+This chatbot provides general advice only.
+Always consult a qualified doctor for serious or persistent conditions.
+
+🔥 Ab tum ye README apne project folder me save kar do, phir ZIP banake GitHub ya resume me attach kar do.
+
+👉 Batau bhai, kya main tumhare liye ye README.md file ready karke de du abhi?

@@ -1,0 +1,16 @@
+{
+  "conversations": [
+    {
+      "user": "I have fever and cough",
+      "response": "Based on your symptoms, here are some self-care suggestions you can try at home:\n- Stay hydrated, rest, and consider acetaminophen/ibuprofen per label dosing if appropriate.\n- Warm fluids (tea with honey), humidifier/steam inhalation, and throat lozenges.\nIf symptoms worsen or persist for more than a few days, please consult a qualified clinician.",
+      "severity": "mild",
+      "timestamp": "2025-09-30T23:40:48.113807"
+    },
+    {
+      "user": "i have fever and cough\n",
+      "response": "Based on your symptoms, here are some self-care suggestions you can try at home:\n- Stay hydrated, rest, and consider acetaminophen/ibuprofen per label dosing if appropriate.\n- Warm fluids (tea with honey), humidifier/steam inhalation, and throat lozenges.\nIf symptoms worsen or persist for more than a few days, please consult a qualified clinician.",
+      "severity": "mild",
+      "timestamp": "2025-10-01T00:12:27.428781"
+    }
+  ]
+}

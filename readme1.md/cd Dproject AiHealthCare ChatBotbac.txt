@@ -1,0 +1,18 @@
+cd "D:\project Ai\HealthCare ChatBot\backend"
+venv\Scripts\activate       # agar venv already hai
+# agar venv delete kiya tha toh:
+# python -m venv venv
+# venv\Scripts\activate
+# pip install -r requirements.txt
+uvicorn app.main:app --reload
+
+Opens at: http://127.0.0.1:8000
+ (API docs at /docs)
+
+_________
+
+cd "D:\project Ai\HealthCare ChatBot\frontend"
+npm install    # (sirf pehli baar ya node_modules delete hone ke baad)
+npm start
+
+Opens at: http://localhost:3000
